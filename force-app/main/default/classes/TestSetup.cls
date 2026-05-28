@@ -25,5 +25,9 @@ private class TestSetup {
     @isTest
     static void myUnitTest() {
         // TO DO: implement unit test
+        Test.startTest();
+        Test.stopTest();
+        Test.startTest();
+        Test.stopTest();
     }
 }
